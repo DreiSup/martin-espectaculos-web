@@ -5,7 +5,7 @@
 > 2. `datos/muestra-claude-design.json` (datos reales de muestra: fichas, precios y URL de fotos);
 > 3. las capturas de la web actual que quieras enseñar (`capturas/`, sobre todo `01-home`, `04-striper-ficha`, `10-pack-ficha` y `11-asistente`).
 >
-> **Decisiones que aún tiene que confirmar Ysst** (el encargo va con la opción recomendada; si cambia alguna, se cambia aquí antes de pegarlo): D1 URL, D2 reserva, D3 barra móvil, D5 analítica (D4, colores, ya está decidida: los actuales). Están en el §12.
+> **Decisiones de Ysst** (URL, reserva, barra móvil, colores y analítica): todas tomadas el 16/12/2026, en el §12.
 
 ---
 
@@ -111,7 +111,7 @@ Elegante y sugerente, no explícito. En los listados, portadas «de cartel» (re
 
 ---
 
-## 5. Conversión: WhatsApp primero (D2, D3)
+## 5. Conversión: WhatsApp primero
 
 ### 5.1 Reglas
 
@@ -291,7 +291,7 @@ Volumen real: 40 stripers, 44 boys, 2 gogós, 3 animadores, 1 broma/actor, 9 dis
 
 ---
 
-## 10. URL y SEO (D1)
+## 10. URL y SEO
 
 - **Se conservan las URL actuales** para no perder 25 años de posicionamiento: `/es/servicios/<categoria>`, `/es/servicios/<categoria>/<ciudad>`, `/es/servicios/<categoria>/<ciudad>/<ficha>`, `/es/packs/packs-despedidas[/<ciudad>[/<pack>]]`, `/es/fiestas/<tipo>`, `/es/despedidas-de-soltera[/<ciudad>]`, `/es/despedidas-de-soltero[/<ciudad>]`, `/es/web/contactar`. Legales con las rutas de kit (`/aviso-legal`, `/privacidad`, `/cookies`).
 - **Una página por ficha**: la de su ciudad canónica (la que la web ya declara). Las copias en otras ciudades redirigen con 301 a esa; su precio aparece en la tabla «Dónde y cuánto».
@@ -312,16 +312,15 @@ Volumen real: 40 stripers, 44 boys, 2 gogós, 3 animadores, 1 broma/actor, 9 dis
 
 ---
 
-## 12. Decisiones pendientes de Ysst (opción recomendada en negrita)
+## 12. Decisiones tomadas por Ysst (16/12/2026)
 
-| | Decisión | Opciones |
+| | Decisión | Elegido |
 |---|---|---|
-| D1 | URL | **Conservar las actuales + 301 solo de las copias** · rutas cortas nuevas (`/stripers/luna`) con ~2.070 redirecciones |
-| D2 | Reserva | **WhatsApp + enlace de pago (Bizum/Redsys) que envía el gestor al confirmar** · enlace fijo «Pagar señal» por servicio · mantener carrito con pago online (fuera de kit) |
-| D3 | Barra móvil | **[Menú] [WhatsApp] [Llamar]** · [WhatsApp] [Llamar] |
-| D5 | Analítica | **Vercel Analytics sin cookies (kit)** · mantener Google Analytics/Ads (hace falta ampliar el aviso de cookies de core) |
-
----
+| D1 | URL | **Conservar las actuales** + 301 solo de las copias de una ficha en otras ciudades (§10) |
+| D2 | Reserva | **Por WhatsApp, sin pago en la web por ahora.** Quizá se integre Stripe más adelante: deja un hueco discreto en la caja de reserva y en Mi Fiesta para un futuro botón «Pagar señal», sin diseñarlo como activo |
+| D3 | Barra móvil | **[Menú] [WhatsApp] [Llamar]** |
+| D4 | Colores | **Los actuales** (negro + oro del logo, Roboto Slab + Open Sans), renovados (§4) |
+| D5 | Analítica | **Vercel Analytics sin cookies** (kit). Sin Google Analytics ni Ads: el aviso de cookies solo cubre el mapa |
 
 ## 13. Qué entregar
 

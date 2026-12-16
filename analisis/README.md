@@ -37,9 +37,9 @@ Punto de partida del rediseño. Todo sale de un rastreo completo de la web actua
 6. **Fotos en miniatura**: la web enseña versiones de 400×400 cuando existen originales de hasta 1230×1496.
 7. **El oro es un parche** sobre una web que fue magenta; quedan restos magenta y el pie pone texto blanco sobre oro (2,2:1).
 
-## Decisiones pendientes de Ysst
+## Decisiones de Ysst (16/12/2026)
 
-Cuatro del §12 del encargo: URL, reserva y pago, barra móvil y analítica. El encargo va con la opción recomendada de cada una. Colores: decididos por Ysst el 16/12/2026, los del sistema actual (negro + oro del logo), con una ejecución más especial y renovada.
+Todas tomadas: URL actuales + 301 de las copias; reserva por WhatsApp sin pago en la web (Stripe quizá más adelante); barra móvil [Menú] [WhatsApp] [Llamar]; colores actuales renovados; Vercel Analytics sin cookies. Detalle en el §12 del encargo.
 
 ## Preguntas para el cliente (las imprescindibles)
 
