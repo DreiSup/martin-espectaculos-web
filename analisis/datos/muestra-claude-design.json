@@ -1,0 +1,862 @@
+{
+ "aviso": "Datos REALES de martinespectaculos.com (rastreo 16/12/2026). Úsalos tal cual: no inventes precios ni textos. Las fotos se cargan desde la web actual solo para el prototipo.",
+ "negocio": {
+  "nombre": "Martín Espectáculos",
+  "telefonos": [
+   "699 51 30 32",
+   "615 82 78 61"
+  ],
+  "email": "info@martinespectaculos.com",
+  "valoracion_google": "4,7/5 · +500 reseñas (pendiente de confirmar)",
+  "desde": "2000 (pendiente de confirmar: la web dice +25, 18, 20 y 22 años)",
+  "logo": "https://www.martinespectaculos.com/es/img/Logo_dorado.svg"
+ },
+ "stripers": [
+  {
+   "categoria": "stripers",
+   "slug": "luna",
+   "nombre": "Luna",
+   "ciudades": [
+    "castellon-de-la-plana",
+    "valencia"
+   ],
+   "precios_por_ciudad": {
+    "castellon-de-la-plana": "250,00 €",
+    "valencia": "180,00 €"
+   },
+   "resumen": "Stripper, gogó y espectáculos de fuego en Valencia para eventos y fiestas privadas en Valencia",
+   "atributos": {
+    "Altura": "1'74 cm",
+    "Nacionalidad": "Española",
+    "Edad": "35",
+    "Vestuario": [
+     "Bailarina",
+     "Catwoman",
+     "Colegiala",
+     "Enfermera",
+     "Policia",
+     "Cabaret"
+    ]
+   },
+   "valoracion_interna": "4,25",
+   "videos": [],
+   "texto_literal": "Luna\nLuna\nPublicado: 03/09/2023\n00:00:00\nStripper, gogó y espectáculos de fuego en Valencia para eventos y fiestas privadas en Valencia\nAños de experiencia destacan en ella y espectácular en todos los sentidos y profesionalidad en diferentes espectáculos de fuego, abanicos y resaltando el de Burlesque algo diferente que os hará disfrutar de algo diferente.\nEl espectáculo tiene una duración aproximada de entre\n15m a 20m\n, normalmente la artista cuando termina se queda un rato más para hacerse unas fotografías con vosotros y el tiempo total será de unos\n30m aproximadamente.\nVestuario\nBailarina\nCatwoman\nColegiala\nEnfermera\nPolicia\nCabaret\nAltura\n1'74 cm\nNacionalidad\nEspañola\nEdad\n35",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/808/1693780224587_Espectaculos-fuego-Valencia.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/808/1693780238914_gogo-en-valencia.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/808/1693780254737_espectaculo-fuego-denia.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/808/1693780269861_gogo-en-denia.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/808/1693780298089_stripper-denia-valencia.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/808/1693780318438_stripper-denia.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/808/1693781010256_stripper-gogo-espectaculo-fuego-valencia.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/808/1693782464454_espectaculo-danza-valencia-discoteca.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/808/1693782491549_espectaculo-discoteca-denia-valencia.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/808/1693782516068_espectaculo-fuego-valencia-denia.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/808/1693782551555_gogo-valencia.jpeg"
+   ],
+   "url_actual": "/es/servicios/stripers/castellon-de-la-plana/luna"
+  },
+  {
+   "categoria": "stripers",
+   "slug": "anabel",
+   "nombre": "Anabel",
+   "ciudades": [
+    "barcelona",
+    "girona",
+    "tarragona"
+   ],
+   "precios_por_ciudad": {
+    "barcelona": "180,00 €",
+    "girona": "220,00 €",
+    "tarragona": "210,00 €"
+   },
+   "resumen": "Si estais pensando en hacer una despedida de soltero en Barcelona con stripper, no dudeis en hacer vuestro pedido de fiesta en tan solo 2 minutos",
+   "atributos": {
+    "Altura": "1'72cm",
+    "Nacionalidad": "Española",
+    "Vestuario": [
+     "Catwoman",
+     "Colegiala",
+     "Ejecutiva",
+     "Enfermera",
+     "Marinera",
+     "Policia",
+     "Vaquera",
+     "Jugadora Beisbol"
+    ]
+   },
+   "valoracion_interna": "3,75",
+   "videos": [],
+   "texto_literal": "Anabel\nAnabel\nPublicado: 28/10/2021\n00:00:00\nSi estais pensando en hacer una despedida de soltero en Barcelona con stripper, no dudeis en hacer vuestro pedido de fiesta en tan solo 2 minutos\nAnabel, modelo nacional indiscutible con su 1'72cm os dejara sin habla con su espectáculo fino y elegante, para los amantes del buen gusto.\nDestacar que es modelo de fotografía, publicidad y pasarela\nEl espectáculo tiene una duración aproximada de entre\n15m a 20m\n, normalmente la artista cuando termina se queda un rato más para hacerse unas fotografías con vosotros y el tiempo total será de unos\n30m aproximadamente.\nVestuario\nCatwoman\nColegiala\nEjecutiva\nEnfermera\nMarinera\nPolicia\nVaquera\nJugadora Beisbol\nAltura\n1'72cm\nNacionalidad\nEspañola",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1635447546156_1.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1635447689500_6.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1635447739817_7.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1635447889947_5.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1635447929654_8.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1635447967050_9.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1635708982937_10.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1635710172578_12.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1635710462467_12.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1636580516368_14.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1636580895394_15.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1636581317372_6D98DD3D-3F77-4293-8507-4D0725D137AA.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1636584646611_Anabel_2.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1685471056048_WhatsApp-Image-2023-05-30-at-19-51-00.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1685471068587_WhatsApp-Image-2023-05-30-at-19-51-00--1-.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1685471081663_WhatsApp-Image-2023-05-30-at-19-51-00--2-.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1685471098897_WhatsApp-Image-2023-05-30-at-19-51-01.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/648/1685471240109_Chica-min--1-.jpg"
+   ],
+   "url_actual": "/es/servicios/stripers/barcelona/anabel"
+  },
+  {
+   "categoria": "stripers",
+   "slug": "bea",
+   "nombre": "Bea",
+   "ciudades": [
+    "badajoz",
+    "huelva",
+    "sevilla"
+   ],
+   "precios_por_ciudad": {
+    "badajoz": "300,00 €",
+    "huelva": "200,00 €",
+    "sevilla": "180,00 €"
+   },
+   "resumen": "Bea stripper más demandada en Sevilla para cualquier fiesta o evento por su  belleza y simpatía, andaluza \" por los cuatro costaos...\" Precio al instante",
+   "atributos": {},
+   "valoracion_interna": "4,17",
+   "videos": [],
+   "texto_literal": "Bea\nBea\nPublicado: 03/04/2017\n00:00:00\nBea stripper más demandada en Sevilla para cualquier fiesta o evento por su  belleza y simpatía, andaluza \" por los cuatro costaos...\" Precio al instante\nBea, una espectacular Gogo en las mejores discotecas de Ibiza y\nstriper\nen Sevilla más demandada para despedidas de soltero y cumpleaños o cualquier fiesta o evento por su simpátia y belleza, andaluza \" por los cuatro costaos...\"\nEl espectáculo tiene una duración aproximada de entre\n15m a 20m\n, normalmente la artista cuando termina se queda un rato más para hacerse unas fotografías con vosotros y el tiempo total será de unos\n30m proximadamente.",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1620064158971_striper-mujer-sevilla.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1620064422104_despedidas-de-soltero-en-sevilla.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1620142421041_stripper-despedidas-de-soltero-en-sevilla.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1620232737536_stripper-en-cadiz.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1729203064349_Sevilla-Gogo.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1732135759969_stripper-cordoba-cadiz-huelva.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1732135784920_gogo-sevilla-cadiz-.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1741028487628_gogo-el-puerto-de-santa-maria-en-taman-o-grande.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1741028536228_gogo-cordoba.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1741028570828_gogo-sevilla.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1774737317665_strip-badajoz-en-taman-o-grande-2.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/72/1774737411249_strip-cadiz-en-taman-o-grande.jpeg"
+   ],
+   "url_actual": "/es/servicios/stripers/badajoz/bea"
+  },
+  {
+   "categoria": "stripers",
+   "slug": "anastasia",
+   "nombre": "Anastasia",
+   "ciudades": [
+    "avila",
+    "guadalajara",
+    "madrid",
+    "segovia"
+   ],
+   "precios_por_ciudad": {
+    "avila": "270,00 €",
+    "guadalajara": "220,00 €",
+    "madrid": "180,00 €",
+    "segovia": "250,00 €"
+   },
+   "resumen": "Las mejores stripers en Madrid para despedidas y fiestas privadas de la mano tu agencia de confianza. Contrata en tán sólo 2 minutos",
+   "atributos": {},
+   "valoracion_interna": "4,68",
+   "videos": [
+    "oukBnihAw1Y"
+   ],
+   "texto_literal": "Anastasia\nAnastasia\nPublicado: 06/04/2019\n00:00:00\nLas mejores stripers en Madrid para despedidas y fiestas privadas de la mano tu agencia de confianza. Contrata en tán sólo 2 minutos\nTendréis que tomar un vodka despeues del show de Anastasia que es un nombre de mujer que\nsignifica\n\"resurrección, la que puede resucitar\".\nDe nacionalidad extranjera ésta chica viene de países fríos para resucitaros con esos inmensos ojos azules y su inmejorable show.\nEl espectáculo tiene una duración aproximada de entre\n15m a 20m\n, normalmente la artista cuando termina se queda un rato más para hacerse unas fotografías con vosotros y el tiempo total será de unos\n30m aproximadamente\n.\nContenido externo pendiente de permiso.\nConfigurar cookies\n<iframe frameborder=\"0\" height=\"420\" width=\"420\" src=\"https://www.youtube.com/embed/oukBnihAw1Y\" title=\"Espectaculo de pole dance para eventos en Madrid | Martin Espectaculos\"></iframe>",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/487/1715811254539_stripper-madrid-2024.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/487/1715811284853_stripper-madridi-para-fiestas.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/487/1715811312323_Stripper-mejor-madrid.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/487/1715811570734_stripper-madrid-2024-2.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/487/1783529556099_striper-martin-espectaculos.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/487/1783529592347_gogo-en-madrid.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/487/1783529632765_gogo-madrid.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/487/1783529669938_anastasia-bailarina-exotica-madrid.jpeg"
+   ],
+   "url_actual": "/es/servicios/stripers/avila/anastasia"
+  },
+  {
+   "categoria": "stripers",
+   "slug": "ari",
+   "nombre": "Ari",
+   "ciudades": [
+    "avila",
+    "cuenca",
+    "guadalajara",
+    "madrid",
+    "segovia",
+    "toledo"
+   ],
+   "precios_por_ciudad": {
+    "avila": "270,00 €",
+    "guadalajara": "220,00 €",
+    "madrid": "180,00 €",
+    "segovia": "250,00 €",
+    "toledo": "230,00 €"
+   },
+   "resumen": "Contrata a Ari, stripper para despedidas de soltero, cumpleaños y eventos. Striper a domicilio en Madrid ",
+   "atributos": {},
+   "valoracion_interna": "4,12",
+   "videos": [],
+   "texto_literal": "Ari\nAri\nPublicado: 27/04/2017\n00:00:00\nContrata a Ari, stripper para despedidas de soltero, cumpleaños y eventos. Striper a domicilio en Madrid\nSensual y elegante para vuestra despedida de soltero, cumpleaños o cualquier evento que queráis con un verdadero espectáculo de striptease.\nEl espectáculo tiene una duración aproximada de entre\n15m a 20m\n, normalmente la artista cuando termina se queda un rato más para hacerse unas fotografías con vosotros y el tiempo total será de unos\n30m aproximadamente.",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/165/1493284446800_Ari_01.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/165/1493284461381_Ari_02.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/165/1493284474784_Ari_03.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/165/1493284486584_Ari_04.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548744/165/1493284498929_Principal.jpg"
+   ],
+   "url_actual": "/es/servicios/stripers/avila/ari"
+  }
+ ],
+ "boys": [
+  {
+   "categoria": "boys",
+   "slug": "dante",
+   "nombre": "Dante",
+   "ciudades": [
+    "barcelona",
+    "girona",
+    "tarragona"
+   ],
+   "precios_por_ciudad": {
+    "barcelona": "180,00 €",
+    "girona": "220,00 €",
+    "tarragona": "200,00 €"
+   },
+   "resumen": "Rubén boys en Barcelona a domicilio para despedidas, cumpleaños y cualquier evento | 150€ con la garantía de Martín Espectáculos",
+   "atributos": {
+    "Altura": "1'80",
+    "Vestuario": [
+     "Bombero",
+     "Policia",
+     "Chico Martini",
+     "Oficial & Caballero",
+     "Ejecutivo",
+     "Militar",
+     "Cowboy",
+     "Piloto aviación"
+    ]
+   },
+   "valoracion_interna": "4,17",
+   "videos": [],
+   "texto_literal": "Dante\nDante\nPublicado: 27/04/2017\n00:00:00\nRubén boys en Barcelona a domicilio para despedidas, cumpleaños y cualquier evento | 150€ con la garantía de Martín Espectáculos\nDante es un chico educado, divertido, puntual y muy guapo por supuesto, es joven y siempre dispuesto para animar vuestra fiesta.\nEspectáculo elegante y apto para todos los públicos, garantía 100%.\nSus 7 temporadas en Miami han hecho moldear su estilo.\nEl espectáculo tiene una duración aproximada de entre\n15m a 20m\n, normalmente el artista cuando termina se queda un rato más para hacerse unas fotografías con vosotras y el tiempo total será de unos\n30m aproximadamente.\nVestuario\nBombero\nPolicia\nChico Martini\nOficial & Caballero\nEjecutivo\nMilitar\nCowboy\nPiloto aviación\nAltura\n1'80",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/155/1654290044251_boys-despedidas-soltera-barcelona.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/155/1654290379417_boys-despedidas-tarragona.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/155/1654290392586_boys-para-despedidas-bcn.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/155/1654290406388_despeddias-de-soltera-barcelona.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/155/1654290422836_despedidas-solyera-barcelona.jpeg"
+   ],
+   "url_actual": "/es/servicios/boys/barcelona/dante"
+  },
+  {
+   "categoria": "boys",
+   "slug": "migue-j",
+   "nombre": "Migue J",
+   "ciudades": [
+    "Sevilla",
+    "badajoz",
+    "caceres",
+    "cadiz",
+    "cordoba",
+    "huelva",
+    "sevilla"
+   ],
+   "precios_por_ciudad": {
+    "caceres": "300,00 €",
+    "badajoz": "300,00 €",
+    "cordoba": "210,00 €",
+    "cadiz": "210,00 €",
+    "huelva": "210,00 €",
+    "sevilla": "180,00 €"
+   },
+   "resumen": "Miguel",
+   "atributos": {},
+   "valoracion_interna": "4,48",
+   "videos": [],
+   "texto_literal": "Migue J\nMigue J\nPublicado: 03/04/2017\n00:00:00\nMiguel\nCampeón de 2016 de Men's Phisique\nDe policía local (uniformado de forma auténtica) y muy efectivo para hacer entradas por sorpresa simulando un registro o detención.\nTodo esto antes del show\nEl ejecutivo o abogado con su maletín sorpresa...sacará cosas picantes? sacará objetos románticos?u otras sorpresas?\nY el vestuario más cómico y único para un show más cómico...te sorprendera cuando entre en acción el albañil.\nEl espectáculo tiene una duración aproximada de entre\n15m a 20m\n, normalmente el artista cuando termina se queda un rato más para hacerse unas fotografías con vosotras y el tiempo total será de unos\n30m aproximadamente.",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/69/1491688326083_Boys-Sevilla-Miguel_04.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/69/1491688543299_Diseno-sin-titulo.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/69/1491738762920_Boys-Sevilla-Miguel-_02.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/69/1660223826725_Boys-Sevilla.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/69/1660248472789_Boys-Migue--Sevilla.jpeg"
+   ],
+   "url_actual": "/es/servicios/boys/badajoz/migue-j"
+  },
+  {
+   "categoria": "boys",
+   "slug": "cris",
+   "nombre": "Cris",
+   "ciudades": [
+    "Sevilla",
+    "badajoz",
+    "caceres",
+    "cadiz",
+    "huelva",
+    "sevilla"
+   ],
+   "precios_por_ciudad": {
+    "caceres": "300,00 €",
+    "badajoz": "250,00 €",
+    "cadiz": "210,00 €",
+    "huelva": "210,00 €",
+    "sevilla": "180,00 €"
+   },
+   "resumen": "Contrata este boys en Sevilla para tener asegurado el éxito en tu despedida. Disponible en cualquier localidad ",
+   "atributos": {},
+   "valoracion_interna": "4,67",
+   "videos": [],
+   "texto_literal": "Cris\nCris\nPublicado: 24/03/2019\n00:00:00\nContrata este boys en Sevilla para tener asegurado el éxito en tu despedida. Disponible en cualquier localidad\nPicaresco y divertido, simplemente genial. Las risas están aseguradas además del rato agradable.\nAdemás es gogo de las discotecas más prestigiosas de España como Supertmaxe, Privilege o Bora Bora.\nSólo teneis que contratarlo y pasaréis el mejor rato que podáis tener en vuestra despedida de soltera, cumpleaños u otro evento\nEl espectáculo tiene una duración aproximada de entre\n15m a 20m\n, normalmente el artista cuando termina se queda un rato más para hacerse unas fotografías con vosotras y el tiempo total será de unos\n30m aproximadamente.",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/470/1553382639218_Cris-Boys-_02.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/470/1553382655161_cris.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/470/1553382668912_Cristian_02.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/470/1553382684141_Cris-Boys-_01.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548743/470/1553382731098_Boys-Sevilla-Cristian_01.jpg"
+   ],
+   "url_actual": "/es/servicios/boys/badajoz/cris"
+  }
+ ],
+ "discobus": [
+  {
+   "categoria": "disco-bus",
+   "slug": "discobus-rosa-20-pax",
+   "nombre": "Discobus Rosa 20 pax",
+   "ciudades": [
+    "cadiz",
+    "cordoba",
+    "huelva",
+    "sevilla"
+   ],
+   "precios_por_ciudad": {
+    "cordoba": "250,00 €",
+    "cadiz": "450,00 €",
+    "huelva": "450,00 €",
+    "madrid": "300,00 €",
+    "sevilla": "250,00 €"
+   },
+   "resumen": "Discobus para cumpleaños y cualquier fiesta o evento. Música con un sonido espectacular te harán celebrar tu fiesta de una manera muy original",
+   "atributos": {},
+   "videos": [
+    "wJryt8qnwmQ"
+   ],
+   "texto_literal": "Discobus Rosa 20 pax\nDiscobus Rosa 20 pax\nPublicado: 09/04/2017\n00:00:00\nDiscobus para cumpleaños y cualquier fiesta o evento. Música con un sonido espectacular te harán celebrar tu fiesta de una manera muy original\nPara las más coquetas que no quieren pasar desapercibidas, el sonido de 1000w, las luces LEDS y la pantalla de televisión con videos o posibilidad de hacer alguna presentación harán que tu fiesta sea espectácular y personalizada.\nLa despedida más original sin duda, para comuniones y cumpleaños también.\nEl servicio mínimo es de 1 hora\nCapacidad máxima hasta 20 plazas\nEL SERVICIO INCLUYE:\nRecogida y dejada donde querais\n1 hora de servicio\nParada fotográfica (si lo desea)\n2 Botellas a elegir de cava o lambrusco, frizzante o refrescos para los menores\nEXTRAS\nPuedes añadir a tu servicio el extra de botella con refrescos e hielo\nO botellas de cava, lambrusco o frizzante\nY también puedes añadir más tiempo\nA TENER EN CUENTA\nEl precio que aparece en web es para Sevilla capital.\nLos precios son válidos dentro de la ciudad de Sevilla , en el caso de realizar desplazamientos a otras poblaciones cercanas se cobrará un suplemento por desplazamiento.\nConsultenos y le daremos precio.\nTambién se puede contratar recogida y dejada en diferentes localidades para realizar traslados, debe de tener en cuenta que cuando el desplazamiento es por carretera se reducen las plazas a 14 personas máximo.\nConsultenos y le daremos precio.\nContenido externo pendiente de permiso.\nConfigurar cookies\n<iframe frameborder=\"0\" height=\"315\" width=\"560\" src=\"https://www.youtube.com/embed/wJryt8qnwmQ\"></iframe>",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548745/111/1492076107124_Discobus-Rosa_01.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548745/111/1492076146356_Bus-Rosa_05.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548745/111/1492076172473_Bus-Rosa_03.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548745/111/1492076202069_Bus-Rosa_01.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548745/111/1493492241437_17492908_1433410560014129_6479749054632822511_o.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548745/111/1493908353509_13692682_1175091999179321_6941933001280692193_n.jpg"
+   ],
+   "url_actual": "/es/servicios/disco-bus/sevilla/discobus-rosa-20-pax"
+  },
+  {
+   "categoria": "disco-bus",
+   "slug": "discobus-negro--20-pax",
+   "nombre": "Discobus Negro  20 pax",
+   "ciudades": [
+    "cadiz",
+    "huelva",
+    "sevilla"
+   ],
+   "precios_por_ciudad": {
+    "cadiz": "450,00 €",
+    "huelva": "450,00 €",
+    "sevilla": "250,00 €"
+   },
+   "resumen": "Contrata tu Discobus en Sevilla",
+   "atributos": {},
+   "videos": [
+    "2Nh_xxWEiUc"
+   ],
+   "texto_literal": "Discobus Negro  20 pax\nDiscobus Negro  20 pax\nPublicado: 04/04/2017\n00:00:00\nContrata tu Discobus en Sevilla\nPuede contratarlo todo el mundo,y para cualquier evento, ya sea cumpleaños, despedidas, aniversarios y cualquier celebración.\nEl sonido espectacular, que podreis poner vuestra propia lista de reproducción a través del Bluetooth, las luces LED y la pantalla de televisión harán que tu fiesta sea única y personalizada.\nEL SERVICIO INCLUYE:\nRecogida y destino donde querais\n1 hora de servicio mínimo\nParada fotográfica (si lo quereis)\nVarias botellas a elegir de cava, lambrusco, frizzante o lote de refrescos para los menores\nA TENER EN CUENTA :\nEl precio es para Sevilla capital.\nSi quiere el Discobus en otra localidad habrá que añadirle un extra por desplazamiento. Consultenos y le daremos precio.\nTambién se puede contratar recogida y dejada en diferentes localidades para realizar transfer, debe de tener en cuenta que\nen carretera son 14 personas máximo\n.\nConsultenos y le daremos precio.\nEl servicio de comunión tiene un extra\nContenido externo pendiente de permiso.\nConfigurar cookies\n<iframe frameborder=\"0\" height=\"315\" width=\"560\" src=\"https://www.youtube.com/embed/2Nh_xxWEiUc\"></iframe>",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548745/79/1491325437515_Bus-Negro_04.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548745/79/1491325535848_Bus-Negro_06.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548745/79/1491325591027_Discobus_01.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548745/79/1491329868500_Discobus-Negro_011.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548745/79/1492075164227_Discobus-Negro-Sevilla-Interior.jpg"
+   ],
+   "url_actual": "/es/servicios/disco-bus/sevilla/discobus-negro--20-pax"
+  }
+ ],
+ "limusinas": [
+  {
+   "categoria": "alquiler-de-limusinas",
+   "slug": "hummer-rosa-12-pax",
+   "nombre": "Hummer Rosa 12 PAX",
+   "ciudades": [
+    "barcelona"
+   ],
+   "precios_por_ciudad": {
+    "barcelona": "250,00 €"
+   },
+   "resumen": "Alquila nuestra Limusina Hummer Rosa en Barcelona. Pásalo de lujo y diviértete con nuestra espectacular limusina. ¡Hazlo inolvidable!",
+   "atributos": {},
+   "valoracion_interna": "0",
+   "videos": [],
+   "texto_literal": "Hummer Rosa 12 PAX\nHummer Rosa 12 PAX\nPublicado: 17/03/2025\n00:00:00\nAlquila nuestra Limusina Hummer Rosa en Barcelona. Pásalo de lujo y diviértete con nuestra espectacular limusina. ¡Hazlo inolvidable!\nEsta espectacular limusina es ideal para los amantes del rosa. Con capacidad de hasta 12 personas, podrás disfrutar de un paseo por la ciudad de forma diferente y a todo lujo. Con la Hummer Rosa tendrás comodidad, sonido de alta calidad, iluminación led y, por supuesto, el recuerdo de una experiencia única.\nINCLUYE:\nAlquiler de 1 hora de limusina\nContratacion de 1 hora de chófer\n1 hora de servicio\nRecogida y destino donde indiques\nParada para fotografía (sólo si lo queréis)\n2 Botellas de cava, 4 aguas y caramelos (para mayores de edad)\nPosibilidad de cambiar el cava por un lote de refrescos.\nA TENER EN CUENTA:\nEl precio que aparece en web es para Barcelona capital.\nSi desea la limusina en otra localidad, se presupuestará un extra por desplazamiento.\nTambién puede contratar recogida y destino en diferentes localidades para realizar traslados.\nConsúltenos y le daremos precio.",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548746/888/1742243109007_Limusina-Hummer-Rosa.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548746/888/1742856423849_Hummer-Rosa-Interior.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548746/888/1742856474517_Hummer-Rosa-Interior-2.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548746/888/1742936998561_Hummer-rosa-interior-3.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548746/888/1742937058031_Hummer-rosa-15-cumplean-os-barcelona.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548746/888/1742937104494_Hummer-rosa-cumpleanos.jpg"
+   ],
+   "url_actual": "/es/servicios/alquiler-de-limusinas/barcelona/hummer-rosa-12-pax"
+  },
+  {
+   "categoria": "alquiler-de-limusinas",
+   "slug": "lincoln-rosa-8-pax",
+   "nombre": "Lincoln Rosa 8 pax",
+   "ciudades": [
+    "barcelona"
+   ],
+   "precios_por_ciudad": {},
+   "resumen": "Lincoln Rosa 8 pax",
+   "atributos": {},
+   "valoracion_interna": "0",
+   "videos": [],
+   "texto_literal": "Lincoln Rosa 8 pax\nLincoln Rosa 8 pax\nPublicado: 11/05/2017\n00:00:00\nLincoln Rosa 8 pax\nExclusiva y original Lincoln en Catalunya, color rosa.\nLuces de ópera integradas en los cristales tintados.\nLuces Leds.\nAsientos en piel tricolor.\nPantalla de televisión 22\"\nLáser y equipo de sonido de 2000w.\nToda una maravilla móvil\nEl servicio es de una hora y se ofrece cava durante el trayecto.",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548746/214/1494458562793_03.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548746/214/1494458588759_02.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548746/214/1494458608324_01.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548746/214/1494458634307_04.jpg"
+   ],
+   "url_actual": "/es/servicios/alquiler-de-limusinas/barcelona/lincoln-rosa-8-pax"
+  }
+ ],
+ "packs": [
+  {
+   "categoria": "packs-despedidas",
+   "slug": "dia-y-noche-total",
+   "nombre": "Dia y noche total",
+   "ciudades": [
+    "sevilla"
+   ],
+   "precios_por_ciudad": {},
+   "resumen": "Pack dia y noche total en Sevilla | Por sólo 105€/persona incluye barco yate paseo en limusina o discobus y cena en sala con animaciones y espectáculos",
+   "atributos": {},
+   "videos": [],
+   "texto_literal": "Dia y noche total\nDia y noche total\nPublicado: 12/07/2019\n00:00:00\nINCLUYE\nPaseo en barco de 60 plazas yate durante 1 hora y 30 minutos con menú de degustación\nLimusina + Cava o Lambrusco  o Discobus 1 hora\nCena en Sala Occo con animaciones con 1 copa incluida y descuentos en locales de moda de tardeo sevillano\nPaseo en Barco\nHorario:\n11'30h a 13'00h - 16'30h a 18'00h - 19'30h a 21'00h\nDisfruta de un bonito paseo en el mejor barco de Sevilla por el Guadalquivir de 90 minutos de duración donde además tendréis un menú de degustación que consta de:\nChacina ibérica de primera calidad (jamón, caña de lomo, chorizo y salchichón)\nBebidas: (no es barra libre) rebujito, cerveza, refrescos y agua o 1 copa\nPaseo en Limusina o Discobus\nUn bonito paseo en limusina durante 60 minutos por la capital hispalense donde además podremos brindar con 2 botellas de cava y disfrutar camino de la cena.\nHorario:\nA elegir\nTe ofrecemos la mejor Sala de despedidas con discoteca de Sevilla para despedidas de soltero y soltera donde tenemos incluido:\nCena + 1 copa incluida en el menú\nNOVEDAD 2025\nEspectáculo con Drag Queen\nAnimación y juegos\nSesión de fotos\nPostre y brindis\nRegalo para los novios\nSorteo de 5 copas\nEntrada VIP a Discoteca OCCO\nHorario:\n22:00",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1581357682773_fiesta-en-barco-privado-sevilla.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1581357706120_despedidas-de-soltera-boat-party-sevilla.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1581357716694_como-celebrar-tu-fiesta-de-cumpleanos-en-sevilla.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1581357735937_despedidas-de-soltero-barco-sevilla.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1581358364279_Occo_07.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1581358378121_Occo_12.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1673548018977_Limusina-sevilla.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1673548093464_limusina-en-sevilla-precio.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1673548161443_Limusina-sevilla-interior.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1673548243296_Discobus_13.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1673548295007_no--3-.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1673548457511_discobus-negro-sevilla.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1673548604529_Occo_04.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1673548828384_IMG-20170330-WA0008.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/525/1673548847935_IMG-20170330-WA0022.jpg"
+   ],
+   "url_actual": "/es/packs/packs-despedidas/sevilla/dia-y-noche-total"
+  },
+  {
+   "categoria": "packs-despedidas",
+   "slug": "discobus-party---discobus---espectaculo",
+   "nombre": "Discobus Party | discobus + espectaculo",
+   "ciudades": [
+    "sevilla"
+   ],
+   "precios_por_ciudad": {
+    "alicante": "23,50 €",
+    "sevilla": "48,50 €"
+   },
+   "resumen": "Discobus + Espectáculo",
+   "atributos": {},
+   "videos": [
+    "lEHnqpVaOUM"
+   ],
+   "texto_literal": "Discobus Party | discobus + espectaculo\nDiscobus Party | discobus + espectaculo\nPublicado: 16/06/2017\n00:00:00\nEste pack para despedidas en Sevilla incluye;\n-1 hora de servicio en Discobús+ Espectáculo erótico con redada policial muy divertida en el mismo Discobús.\nPuedes elegir entre los distintos\nBoys\ny\nStripers\nen Sevilla\nNo te lo puedes perder. ¡¡La diversión está asegurada!!\nCon capacidad hasta 20 plazas homologadas.\nContenido externo pendiente de permiso.\nConfigurar cookies\n<iframe frameborder=\"0\" height=\"315\" width=\"560\" src=\"https://www.youtube.com/embed/lEHnqpVaOUM\"></iframe>",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/233/1502109268420_1491329868500_Discobus-Negro_011.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/233/1502109276398_1492076107124_Discobus-Rosa_01.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/233/1502109283268_1492076146356_Bus-Rosa_05.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/233/1502109291267_1492076172473_Bus-Rosa_03.jpg"
+   ],
+   "url_actual": "/es/packs/packs-despedidas/sevilla/discobus-party---discobus---espectaculo"
+  },
+  {
+   "categoria": "packs-despedidas",
+   "slug": "premium---cena---discobus-o-limusina---espectaculo---reservado-vip-disco",
+   "nombre": "premium | Cena + discobus o limusina + espectáculo + reservado vip disco",
+   "ciudades": [
+    "sevilla"
+   ],
+   "precios_por_ciudad": {},
+   "resumen": "Cena + Espectáculo + Discobus + Reservado VIP Discoteca",
+   "atributos": {},
+   "videos": [],
+   "texto_literal": "premium | Cena + discobus o limusina + espectáculo + reservado vip disco\npremium | Cena + discobus o limusina + espectáculo + reservado vip disco\nPublicado: 19/06/2017\n00:00:00\nEste Pack para despedidas en Sevilla incluye:\n-Almuerzo o cena en Restaurante\n-1 hora de servicio de Discobus ó limusina Lincoln Blanca\n-1 Espectáculo a elegir en el Discobus ó en el Restaurante\n- Reservado VIP con botella, en una de las terrazas de moda a elegir\nESPECTÁCULO A ELEGIR\n1 - Espectáculo de striptease\nque tiene una duración aproximada de entre\n15m a 20m\n, normalmente el artista cuando termina se queda un rato más para hacerse unas fotografías con el grupo y el tiempo total será de unos\n30m aproximadamente.\n2 - Actor/Actriz - Camarero infiltrado (espectáculo humorístico)\nque en vuestra despedida o cualquier tipo de evento pondrá esa nota de humor y guinda del pastel.\n3 - Broma Personalizada.\nRisas aseguradas porque somos ingenieros de la diversión.\nPuedes elegir entre los distintos\nBoys\ny\nStriper\nen Sevilla.\nRESERVADO VIP CON BOTELLA\nEste servicio incluye entrada VIP sin cola hasta vuestro reservado, zona acotada, disfruta con tranquilidad en tu evento sin incomodidades ni esperas.\n1 Botella de alcohol por cada 4 personas a elegir primeras marcas con refrescos , con servicio de camarero. reservado VIP en una de las terrazas de moda a elegir.",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499696871947_Restaurante-San-Marco-_05.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499696918397_Restaurante-San-Marco_03.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499696939161_Restaurante-San-Marco_02.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697030831_el-3-de-oro.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697056966_3-de-oro_01_01.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697075861_3-de-oro_02.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697132101_Discobus_rosa.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697145255_discobus_negro.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697172891_Bromas.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697293500_ri_locbild1278460.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697344025_Rosso_01.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697417453_logo.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697462318_bILINDO_01-JPG.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697543362_logo.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499697589461_Palenque_05.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499698163149_logo-ocean.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548758/235/1499698222095_FB_IMG_1497954149720.jpg"
+   ],
+   "url_actual": "/es/packs/packs-despedidas/sevilla/premium---cena---discobus-o-limusina---espectaculo---reservado-vip-disco"
+  }
+ ],
+ "restaurantes": [
+  {
+   "categoria": "restaurantes-para-despedidas",
+   "slug": "pilsen",
+   "nombre": "Pilsen",
+   "ciudades": [
+    "alicante"
+   ],
+   "precios_por_ciudad": {},
+   "resumen": "Restaurante para grupos, despedidas, reuniones y fiestas. Déjate embaucar por un restaurante de renombre en Alicante con años de experiencia",
+   "atributos": {},
+   "valoracion_interna": "0",
+   "videos": [],
+   "texto_literal": "Pilsen\nPilsen\nPublicado: 27/06/2017\n00:00:00\nRestaurante para grupos, despedidas, reuniones y fiestas. Déjate embaucar por un restaurante de renombre en Alicante con años de experiencia\nPilsen, un emblemático establecimiento que empezó en Elche hace más de 15 años y en su trayectoria ya cuenta con numerosos premios.\nAhora tiene un restaurante en Alicante para que podáis disfrutar de vuestra celebración sin preocuparos de nada.\nMantiene la misma filosofía desde sus inicios, seleccionando cuidadosamente todos sus productos con la máxima calidad y frescura, con la ilusión de ofrecer a sus clientes lo mejor y el servicio más esmerado.\nMENÚS\nDIRECCIÓN Y UBICACIÓN\nContenido externo pendiente de permiso.\nConfigurar cookies\n<iframe frameborder=\"0\" height=\"300\" width=\"400\" src=\"https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d100129.90401260639!2d-0.555007344025021!3d38.347604869633564!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0xd6237ad85b9e5e1%3A0xfd64d125f3811868!2sRestaurante+Pilsen%2C+Calle+Pintor+Sorolla%2C+3%2C+03002+Alicante!3m2!1d38.3476257!2d-0.4849671!5e0!3m2!1ses!2ses!4v1498591477114\" style=\"border: 0;\"></iframe>",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548747/272/1498644335702_15824_651087568322785_1683462955838637505_nescal.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548747/272/1498644374090_1506760_651087594989449_4652809035916826308_nescal.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548747/272/1498644399987_10434215_656513967780145_4673515651857303732_nescal.jpg"
+   ],
+   "url_actual": "/es/servicios/restaurantes-para-despedidas/alicante/pilsen"
+  },
+  {
+   "categoria": "restaurantes-para-despedidas",
+   "slug": "sensations",
+   "nombre": "Sensations",
+   "ciudades": [
+    "almeria"
+   ],
+   "precios_por_ciudad": {
+    "almeria": "35,00 €"
+   },
+   "resumen": "Restaurante en costa de Almeria para despedidas de soltera y soltero. Destacadas paellas, solomillos y entrecots. No busques mas y contrata en tan sólo 2 minutos ",
+   "atributos": {},
+   "valoracion_interna": "0",
+   "videos": [],
+   "texto_literal": "Sensations\nSensations\nPublicado: 16/06/2022\n00:00:00\nRestaurante en costa de Almeria para despedidas de soltera y soltero. Destacadas paellas, solomillos y entrecots. No busques mas y contrata en tan sólo 2 minutos\nSensations Restaurant and music bar es un restaurante que se destaca por sus sobresalientes platos de paella, solomillo y entrecot. Brinda una atención personalizada a cada uno de sus clientes. Disfruta de sus exquisitos platos acompañado de buena música.\nMENU 1\nUBICACIÓN\nContenido externo pendiente de permiso.\nConfigurar cookies\n<iframe height=\"450\" width=\"600\" src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5198.401833974309!2d-1.8405384766145725!3d37.11556454430567!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x25357ca6e5b0e861!2sSensations%20Restaurant%20%26%20Music%20Bar!5e0!3m2!1ses!2ses!4v1655368634875!5m2!1ses!2ses\" style=\"border: 0;\"></iframe>",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548747/704/1655368835673_Sensations-7.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548747/704/1655368856964_Sensations-3.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548747/704/1655368874169_Sensations-5.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548747/704/1655368888854_Sensations-1.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548747/704/1655368911633_Sensations-6.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548747/704/1655368931087_Sensations-2.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548747/704/1655369006526_Sensations-4.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548747/704/1655369042192_Sensations-8.jpeg"
+   ],
+   "url_actual": "/es/servicios/restaurantes-para-despedidas/almeria/sensations"
+  }
+ ],
+ "boat_party": [
+  {
+   "categoria": "boat-party",
+   "slug": "fiesta-en-barco",
+   "nombre": "Fiesta en Barco",
+   "ciudades": [
+    "alicante"
+   ],
+   "precios_por_ciudad": {},
+   "resumen": "Fiesta en barco Alicante.Todas las fiestas en barco de Alicante con horarios y precios. Toda la actividad detallada para que no te os escape nada",
+   "atributos": {},
+   "valoracion_interna": "0",
+   "videos": [],
+   "texto_literal": "Fiesta en Barco\nFiesta en Barco\nPublicado: 14/06/2019\n00:00:00\nFiesta en barco Alicante.Todas las fiestas en barco de Alicante con horarios y precios. Toda la actividad detallada para que no te os escape nada\nFECHA: DE MAYO A SEPTIEMBRE",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548753/519/1560501822646_foto-vista-desde-alicante.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548753/519/1560501851296_te-lo-vas-a-perder.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548753/519/1560501866091_despedidas-en-barco-alicante-martin-espectaculos.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548753/519/1560501883727_boat-party-animacion-alicante.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548753/519/1560501903882_boat-party-dia.png",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548753/519/1560504867926_fiesta-barco-alicante.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548753/519/1560668864605_barco-noche.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548753/519/1560668905687_fiesta-en-barco-alicante.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548753/519/1560668922254_barco-de-fiesta-en-alicante-noche.jpg"
+   ],
+   "url_actual": "/es/servicios/boat-party/alicante/fiesta-en-barco"
+  }
+ ],
+ "actividades": [
+  {
+   "categoria": "actividades",
+   "slug": "tuppersex",
+   "nombre": "Tuppersex",
+   "ciudades": [
+    "a-coruna",
+    "albacete",
+    "alicante",
+    "almeria",
+    "andorra",
+    "avila",
+    "badajoz",
+    "barcelona",
+    "bilbao",
+    "burgos",
+    "caceres",
+    "cadiz",
+    "castellon-de-la-plana",
+    "ciudad-real",
+    "cuenca",
+    "el-hierro",
+    "fuerteventura",
+    "girona",
+    "guadalajara",
+    "guipuzcoa",
+    "huelva",
+    "huesca",
+    "ibiza",
+    "jaen",
+    "la-gomera",
+    "la-palma",
+    "lanzarote",
+    "leon",
+    "lleida",
+    "logrono",
+    "lugo",
+    "madrid",
+    "murcia",
+    "orense",
+    "oviedo",
+    "palencia",
+    "palma-de-mallorca",
+    "pamplona",
+    "pontevedra",
+    "salamanca",
+    "san-sebastian",
+    "santander",
+    "sevilla",
+    "soria",
+    "tarragona",
+    "tenerife",
+    "teruel",
+    "toledo",
+    "valencia",
+    "valladolid",
+    "vitoria",
+    "zamora",
+    "zaragoza"
+   ],
+   "precios_por_ciudad": {
+    "almeria": "250,00 €",
+    "a-coruna": "250,00 €",
+    "albacete": "250,00 €",
+    "alicante": "250,00 €",
+    "barcelona": "250,00 €",
+    "avila": "250,00 €",
+    "bilbao": "250,00 €",
+    "caceres": "250,00 €",
+    "castellon-de-la-plana": "250,00 €",
+    "burgos": "250,00 €",
+    "badajoz": "250,00 €",
+    "ciudad-real": "250,00 €",
+    "cadiz": "250,00 €",
+    "girona": "250,00 €",
+    "guadalajara": "250,00 €",
+    "huelva": "250,00 €",
+    "huesca": "250,00 €",
+    "guipuzcoa": "250,00 €",
+    "ibiza": "250,00 €",
+    "jaen": "250,00 €",
+    "lugo": "250,00 €",
+    "lleida": "250,00 €",
+    "logrono": "250,00 €",
+    "leon": "250,00 €",
+    "murcia": "250,00 €",
+    "palencia": "250,00 €",
+    "madrid": "250,00 €",
+    "pontevedra": "250,00 €",
+    "palma-de-mallorca": "250,00 €",
+    "pamplona": "250,00 €",
+    "orense": "250,00 €",
+    "soria": "250,00 €",
+    "salamanca": "250,00 €",
+    "santander": "250,00 €",
+    "tarragona": "250,00 €",
+    "zamora": "250,00 €",
+    "sevilla": "250,00 €",
+    "teruel": "250,00 €",
+    "tenerife": "250,00 €",
+    "valladolid": "250,00 €",
+    "valencia": "250,00 €",
+    "toledo": "250,00 €",
+    "vitoria": "250,00 €",
+    "zaragoza": "250,00 €"
+   },
+   "resumen": "Tuppersex para fiestas contrata y comprueba la disponibilidad en tan solo 2 minutos reuniones de tuppersex en cualquier ciudad, para despedidas de soltera, para parejas y también reuniones tuppersex. Consulta el precio en web",
+   "atributos": {},
+   "valoracion_interna": "0",
+   "videos": [],
+   "texto_literal": "Tuppersex\nTuppersex\nPublicado: 29/01/2022\n00:00:00\nTuppersex para fiestas contrata y comprueba la disponibilidad en tan solo 2 minutos reuniones de tuppersex en cualquier ciudad, para despedidas de soltera, para parejas y también reuniones tuppersex. Consulta el precio en web\nPARA DESPEDIDAS\nEs un clásico en las despedidas de soltera o mixtas por supuesto, nuestras asesoras de tuppersex pondrán un toque de erotismo elegante a vuestra reunión, risas, rubores y caña para las más atrevidas.\nMuestra más de 60 productos de cosmética, juguetería y lencería. Oler, probar y tocar.\nTodas nuestras Asesoras están formadas en sexología, son majísimas, para hacer un Tappersex súper divertido, para sacar el mayor potencial sexual tanto individual como en pareja con los productos eróticos.\nQUE INCLUYE :\n- De 1 hora y media a 2 horas de servicio mínimo\n- Muestra de más de 60 productos\nPARA TODOS\nSiempre podéis contratar para amenizar y terminar con show erótico de striper o boys",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548749/662/1643468218922_TUPPERSEX-MARTIN-ESPECTACULOS-Medium.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548749/662/1643468476173_tuppersex-martin-espectaculos-Medium.jpeg"
+   ],
+   "url_actual": "/es/servicios/actividades/albacete/tuppersex"
+  },
+  {
+   "categoria": "actividades",
+   "slug": "gincana-de-fotos",
+   "nombre": "Gincana de fotos",
+   "ciudades": [
+    "badajoz",
+    "barcelona",
+    "benalmadena",
+    "bilbao",
+    "cadiz",
+    "chiclana-de-la-frontera",
+    "conil-de-la-frontera",
+    "cordoba",
+    "el-puerto-de-santa-maria",
+    "fuengirola",
+    "granada",
+    "huelva",
+    "ibiza",
+    "jerez-de-la-frontera",
+    "madrid",
+    "malaga",
+    "mojacar",
+    "palma-de-mallorca",
+    "punta-umbria",
+    "sevilla",
+    "soria",
+    "tarragona",
+    "tenerife",
+    "toledo",
+    "torremolinos",
+    "valencia",
+    "zaragoza"
+   ],
+   "precios_por_ciudad": {
+    "barcelona": "150,00 €",
+    "benalmadena": "150,00 €",
+    "bilbao": "150,00 €",
+    "badajoz": "150,00 €",
+    "cordoba": "150,00 €",
+    "chiclana-de-la-frontera": "150,00 €",
+    "el-puerto-de-santa-maria": "150,00 €",
+    "conil-de-la-frontera": "150,00 €",
+    "cadiz": "150,00 €",
+    "fuengirola": "150,00 €",
+    "huelva": "150,00 €",
+    "granada": "150,00 €",
+    "ibiza": "150,00 €",
+    "jerez-de-la-frontera": "150,00 €",
+    "mojacar": "150,00 €",
+    "malaga": "150,00 €",
+    "madrid": "150,00 €",
+    "palma-de-mallorca": "150,00 €",
+    "soria": "150,00 €",
+    "tarragona": "150,00 €",
+    "sevilla": "150,00 €",
+    "torremolinos": "150,00 €",
+    "tenerife": "150,00 €",
+    "valencia": "150,00 €",
+    "toledo": "150,00 €",
+    "zaragoza": "150,00 €",
+    "punta-umbria": "150,00 €"
+   },
+   "resumen": "Una idea original para vuestra despedida de soltera o soltero es realizar un book con una gincana de fotos para tener el mejor regalo de un día tan especial.",
+   "atributos": {},
+   "valoracion_interna": "0",
+   "videos": [],
+   "texto_literal": "Gincana de fotos\nGincana de fotos\nPublicado: 18/06/2020\n00:00:00\nUna idea original para vuestra despedida de soltera o soltero es realizar un book con una gincana de fotos para tener el mejor regalo de un día tan especial.\nLa sesión incluye maratón de fotografías para terminar con un Book profesional para vuestro grupo,retocadas y elegidas.\nLas fotografías se realizan donde tengais las actividades.\nNo parareis de posar aquí y allí, os sentireis como famosas y sereis la sin duda el punto de todas las miradas\nSe entregan todas las fotos en formato jpg por email en máxima calidad para que tengáis la posibilidad de imprimirlas, subirlas en redes sociales...o podría ser un excelente regalo para la novia o el novio",
+   "fotos": [
+    "https://www.martinespectaculos.com/files/servicios/9760/2548749/579/1592472320184_sesion-de-fotografia-para-despedidas-de-soltera.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548749/579/1592472347031_anillo-inflable-miss-saturday.png",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548749/579/1592472361731_fotografias-para-despedidas.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548749/579/1625699120046_sesion-para-despedidas.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548749/579/1625778441100_Ideas-originales-para-despedidas-d-soltera-en-cadiz-chiclana-conil.jpeg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548749/579/1626548146177_foto-copas.jpg",
+    "https://www.martinespectaculos.com/files/servicios/9760/2548749/579/1626548226676_sesion-de-fotos-despedidas-d-solteras.jpg"
+   ],
+   "url_actual": "/es/servicios/actividades/badajoz/gincana-de-fotos"
+  }
+ ],
+ "stripers_en_valencia": [
+  "Paloma",
+  "Luna",
+  "Vero",
+  "María"
+ ],
+ "precios_sevilla": {
+  "Discobus Party | discobus + espectaculo": "48,50 €",
+  "Bea": "180,00 €",
+  "Patricia": "180,00 €",
+  "Laura": "180,00 €",
+  "Voga": "180,00 €",
+  "Migue J": "180,00 €",
+  "Cris": "180,00 €",
+  "Fran": "180,00 €",
+  "Andy Neggrao": "180,00 €",
+  "Discobus Rosa 20 pax": "250,00 €",
+  "Discobus Negro  20 pax": "250,00 €",
+  "Limusina lincoln 8 plazas": "210,00 €",
+  "Lincoln rosa 8 pax": "170,00 €",
+  "Alojamientos": "30,00 €",
+  "Mama Carmen | zona centro las setas": "35,00 €",
+  "Piano Piano | torre del oro": "43,00 €",
+  "Lola Cazerola | zona triana": "43,00 €",
+  "San Marco Zona plaza España": "36,00 €",
+  "Sevilla Bahia | zona nervion": "46,00 €",
+  "Boat 10 pax": "200,00 €",
+  "Catamarán 11 pax": "180,00 €",
+  "Paseo en barco + degustacion": "39,00 €",
+  "New Boat 2 - 30 pax": "380,00 €",
+  "New Boat 1 - 50 pax": "450,00 €",
+  "Gincana de fotos": "150,00 €",
+  "Gymkana de la risa": "180,00 €",
+  "Taller de flamenco o sevillanas": "20,00 €",
+  "Escape Room": "79,00 €",
+  "Coche de Caballos": "85,00 €",
+  "Soccerball": "200,00 €",
+  "Karting Indoor": "42,00 €",
+  "Karting Outdoor": "14,00 €",
+  "Paintball": "28,00 €",
+  "Paintball Friendly Fire": "15,00 €",
+  "Tuppersex": "250,00 €",
+  "Capea": "650,00 €",
+  "Beauty Party": "20,00 €",
+  "Animador para despedidas y fiestas": "170,00 €",
+  "Animador DJ": "250,00 €",
+  "Animadora Yupita": "140,00 €",
+  "Bromas y Actores": "180,00 €",
+  "Occo Pool Party": "25,00 €",
+  "Rosso by Antique": "150,00 €",
+  "Bilindo": "150,00 €",
+  "Ocean": "120,00 €",
+  "Antique Theatro": "160,00 €",
+  "Occo": "130,00 €",
+  "Palenque": "100,00 €",
+  "Casino": "120,00 €",
+  "Karting  Outdoor Ciudad": "35,00 €",
+  "Gogos": "180,00 €"
+ }
+}
