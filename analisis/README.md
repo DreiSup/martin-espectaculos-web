@@ -9,7 +9,7 @@ Punto de partida del rediseño. Todo sale de un rastreo completo de la web actua
 | `prompt-claude-design.md` | **El encargo para Claude Design** (se pega junto al brief v2 de kit y `datos/muestra-claude-design.json`) |
 | `inventario/` | Un `.md` por categoría: página índice, páginas por ciudad y **cada ficha única con su texto completo, atributos, precios por ciudad y todas sus fotos**. `otras-paginas.md`: home, fiestas, despedidas, asistente, Mi Fiesta, contacto y legales |
 | `informes/01-copy-conversion.md` | Copy: propuesta de valor, incoherencias, ortografía, titulares, fichas reescritas (antes/después), FAQ, microcopy |
-| `informes/02-diseno-visual.md` | Diseño: auditoría por captura, paleta y tipografía reales, dirección «Gala» con los 16 tokens, piezas |
+| `informes/02-diseno-visual.md` | Diseño: auditoría por captura, paleta y tipografía reales, piezas. **Su paleta «Gala» queda sustituida**: Ysst decidió (16/12) mantener los colores actuales (ver §4 del encargo) |
 | `informes/03-estructura-paginas.md` | Arquitectura: mapa actual, tabla ciudad × categoría, rutas, 301, navegación, modelo de datos |
 | `informes/04-ctas-reserva.md` | Embudo: cómo convierte hoy, fricción medida, CTAs por página, carrito sí o no |
 | `informes/05-movil-whatsapp.md` | Móvil y WhatsApp: primer pantallazo, barra, selector de ciudad, compartir, mensajes precargados |
@@ -39,7 +39,7 @@ Punto de partida del rediseño. Todo sale de un rastreo completo de la web actua
 
 ## Decisiones pendientes de Ysst
 
-Las cinco del §12 del encargo: URL, reserva y pago, barra móvil, dirección visual y analítica. El encargo va con la opción recomendada de cada una.
+Cuatro del §12 del encargo: URL, reserva y pago, barra móvil y analítica. El encargo va con la opción recomendada de cada una. Colores: decididos por Ysst el 16/12/2026, los del sistema actual (negro + oro del logo), con una ejecución más especial y renovada.
 
 ## Preguntas para el cliente (las imprescindibles)
 

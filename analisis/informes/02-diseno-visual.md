@@ -1,5 +1,7 @@
 # 02 · Diseño visual y UI — martinespectaculos.com
 
+> **Nota (16/12/2026):** Ysst decidió mantener los colores del sistema de diseño actual (negro `#000000` + oro `#D7A547` y sus tonos) con Roboto Slab y Open Sans. La alternativa «Gala» de este informe queda descartada; vale todo lo demás (auditoría, piezas, fotos, prioridades).
+
 Revisé las 18 páginas clave en escritorio (1440 px) y en móvil (390 px), con el primer pantallazo y la página completa. También consulté el CSS en vivo (`/es/css/piel_oro.css`, `martine.css`, `cabecera.css`) y descargué una muestra de fotos para medir tamaños y proporciones. Todas las capturas citadas están en `analisis/capturas/`.
 
 ---

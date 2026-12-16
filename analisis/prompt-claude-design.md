@@ -5,7 +5,7 @@
 > 2. `datos/muestra-claude-design.json` (datos reales de muestra: fichas, precios y URL de fotos);
 > 3. las capturas de la web actual que quieras enseñar (`capturas/`, sobre todo `01-home`, `04-striper-ficha`, `10-pack-ficha` y `11-asistente`).
 >
-> **Decisiones que aún tiene que confirmar Ysst** (el encargo va con la opción recomendada; si cambia alguna, se cambia aquí antes de pegarlo): D1 URL, D2 reserva, D3 barra móvil, D4 dirección visual, D5 analítica. Están en el §12.
+> **Decisiones que aún tiene que confirmar Ysst** (el encargo va con la opción recomendada; si cambia alguna, se cambia aquí antes de pegarlo): D1 URL, D2 reserva, D3 barra móvil, D5 analítica (D4, colores, ya está decidida: los actuales). Están en el §12.
 
 ---
 
@@ -42,34 +42,54 @@ Este encargo sigue la arquitectura de kit (Next.js + Tailwind, tokens comunes, p
 
 ---
 
-## 4. Dirección visual: «Gala» (D4, recomendada)
+## 4. Dirección visual: la marca de siempre, renovada (decisión de Ysst, 16/12/2026)
 
-**Cómo se siente:** una noche de gala bien organizada. Oscura, cálida y con brillo de oro, pero ordenada como un catálogo serio. «Premium nocturno» por la luz y los materiales (negro cálido, oro mate, fotos grandes), **no por la provocación**. Conserva el oro del logo actual (`/es/img/Logo_dorado.svg`) y retira el magenta, que hoy es un resto de una versión anterior.
+**Regla de Ysst:** la web nueva usa **los mismos colores del sistema de diseño actual** (negro, el oro del logo y sus tonos). Tiene que sentirse **de la misma casa, pero más especial y renovada**. Quien ya conoce la web tiene que reconocerla al instante; lo que cambia es la ejecución: más aire, fotos grandes, mejor jerarquía, detalles de oro con intención y menos ruido.
 
-### 4.1 Tokens comunes (los 16 de kit, con estos valores)
+**Cómo se siente:** una noche de gala bien organizada. Negro y oro como hoy, pero con el oro usado como joya (filos, subrayados, precios, el botón principal) y no como relleno de bandas. «Premium nocturno» por la luz y los materiales, **no por la provocación**. Logo actual: `/es/img/Logo_dorado.svg` (oro sobre negro).
+
+### 4.1 Colores: los actuales, tal cual (sacados del CSS de la web)
+
+| Color actual | Hex | Uso en la web nueva |
+|---|---|---|
+| Negro | `#000000` | Fondo principal, cabecera, pie, barra móvil |
+| Oro (`--oro`) | `#D7A547` | Primario: botón principal, precios, filos, subrayado del H1, chip de ciudad |
+| Oro oscuro (`--oro-texto`) | `#98651E` | Texto y enlaces en oro **sobre blanco** |
+| Oro hover | `#B88A2A` | Hover y pulsado del oro |
+| Oro claro / brillo | `#E3BB62` → `#FFF0B3` | El degradado del logo (`--oro-degradado`): **solo** en detalles (filo de 1 px, subrayado del H1, borde de la tarjeta destacada, estrellas). Nunca de fondo |
+| Blanco | `#FFFFFF` | Zonas de lectura larga (fichas, guías, legales), como las cajas blancas de hoy pero integradas en el diseño |
+| Texto sobre blanco | `#171717` / `#666666` | Cuerpo y texto secundario en las zonas claras |
+
+**Tokens comunes de kit con esos colores:**
 
 | Token | Valor | Nota |
 |---|---|---|
-| `--color-fondo` | `#0E0C0A` | Negro cálido, nunca `#000` |
-| `--color-superficie` | `#1A1612` | Tarjetas y paneles |
-| `--color-alterna` | `#14110E` | Secciones alternas |
-| `--color-texto` | `#F3EDE2` | Marfil |
-| `--color-texto-suave` | `#B5AA97` | Metadatos y ciudades (≈ 7:1) |
-| `--color-borde` | `#3A3229` | |
-| `--color-primario` | `#D7A547` | El oro actual |
-| `--color-sobre-primario` | `#111111` | **Sobre oro, siempre texto oscuro** (blanco sobre oro = 2,2:1, prohibido) |
-| `--color-acento` | `#F1D08A` | Oro claro: precios, estrellas, detalles |
-| `--color-foco` | `#FFE7A3` | Anillo de foco |
-| `--font-titulo` | **Fraunces** (variable, 500–600, `opsz`) | Títulos en minúscula de frase, nunca en MAYÚSCULAS |
-| `--font-texto` | **Manrope** (400/500/700, cifras tabulares) | Precios alineados |
+| `--color-fondo` | `#000000` | |
+| `--color-superficie` | `#141414` | Tarjetas sobre negro (un gris neutro, sin cambiar la paleta) |
+| `--color-alterna` | `#0A0A0A` | Secciones alternas, **sin la rejilla de fondo actual** |
+| `--color-texto` | `#FFFFFF` | Sobre negro |
+| `--color-texto-suave` | `#B3B3B3` | Metadatos y ciudades sobre negro |
+| `--color-borde` | `#2A2A2A` | |
+| `--color-primario` | `#D7A547` | |
+| `--color-sobre-primario` | `#000000` | **Sobre oro, siempre texto negro** (el propio CSS actual lo dice: el blanco no llega; 2,2:1) |
+| `--color-acento` | `#E3BB62` | Oro claro: precios destacados y estrellas (un único amarillo) |
+| `--color-foco` | `#FFF0B3` | Anillo de foco sobre negro |
+| `--font-titulo` | **Roboto Slab** (variable 300–700) | La de hoy, para que se reconozca; renovada: minúscula de frase, peso 500–600 en titulares grandes, 300 solo en antetítulos |
+| `--font-texto` | **Open Sans** (variable, cifras tabulares) | La de hoy, bien declarada (nunca `serif` ni Arial) |
 | `--radius-boton` | `999px` | Píldora |
-| `--radius-tarjeta` | `16px` | |
-| `--radius-foto` | `12px` | |
-| `--text-display` | `clamp(2.5rem, 5.5vw + 1rem, 5.25rem)` | |
+| `--radius-tarjeta` | `14px` | |
+| `--radius-foto` | `10px` | |
+| `--text-display` | `clamp(2.5rem, 5.5vw + 1rem, 5rem)` | |
 
-**Tokens propios:** `--degradado-oro` (solo en filos de 1 px, subrayado del H1 y borde de la tarjeta destacada; nunca de fondo), `--sombra-foto: 0 20px 40px -20px rgb(0 0 0 / .8)`, `--velo-foto: linear-gradient(to top, rgb(14 12 10 / .92), rgb(14 12 10 / 0) 55%)`. Si añades un bloque claro, `--color-oro-texto: #98651E`.
+**Zona clara** (clase `.claro`): en fichas, guías y legales el bloque de texto puede ir sobre blanco, redefiniendo en local `--color-texto: #171717`, `--color-texto-suave: #666666`, `--color-borde: #E5E5E5`, enlaces en `#98651E` y foco `#000000`. Así se conserva el contraste negro/blanco que ya tiene la web, pero sin cajas blancas sueltas con huecos vacíos.
 
-**Prohibido:** magenta, la rejilla de fondo actual, bandas con degradado negro→blanco, texto blanco sobre oro, títulos en mayúsculas, texto justificado.
+**Lo que se renueva (no son colores nuevos, es cómo se usan):**
+- Fuera la **rejilla de fondo**, las **bandas con degradado negro→blanco** y la píldora «+ info».
+- Fuera el **magenta heredado** (`#D70B7D`) que queda en triángulos de precio, «INCLUYE» y «NOVEDAD 2025»: no es parte del sistema actual (el CSS vigente lo sustituyó por el oro). Si el cliente dice que el magenta es suyo, se recupera solo como acento.
+- Títulos en minúscula de frase, no en MAYÚSCULAS. Nada de texto centrado ni justificado en párrafos.
+- Nunca texto blanco sobre oro (hoy pasa en el pie).
+- Tokens propios: `--oro-degradado: linear-gradient(135deg, #98651E, #D7A547 40%, #FFF0B3 60%, #D7A547 80%)`, `--sombra-foto: 0 20px 40px -20px rgb(0 0 0 / .85)`, `--velo-foto: linear-gradient(to top, rgb(0 0 0 / .9), rgb(0 0 0 / 0) 55%)`.
+- **Lo «especial»**: brillo de oro que recorre el filo de la tarjeta destacada al pasar el puntero (solo `transform`/`opacity`, respetando «reducir movimiento»), fotos grandes con velo negro, el precio en oro como protagonista, el logo con su degradado bien grande en el hero y en el pie, y grano muy sutil (`opacity .04`) solo en el hero.
 
 ### 4.2 Fotos
 
@@ -85,8 +105,8 @@ Elegante y sugerente, no explícito. En los listados, portadas «de cartel» (re
 
 ### 4.4 Dos registros: noche y día
 
-- **Noche** (despedidas, stripers, boys, gogós, discotecas, packs): la piel completa de §4.1.
-- **Día y familia** (cumpleaños, comuniones, discobús infantil, boat party de día, actividades): misma piel, pero con fotos luminosas y **sin ninguna categoría +18** en esas páginas ni en sus sugerencias.
+- **Noche** (despedidas, stripers, boys, gogós, discotecas, packs): negro y oro de §4.1.
+- **Día y familia** (cumpleaños, comuniones, discobús infantil, boat party de día, actividades): mismos colores, más zonas claras (`.claro`) y fotos luminosas y **sin ninguna categoría +18** en esas páginas ni en sus sugerencias.
 - En la home, los shows para adultos van en un bloque propio «Shows para adultos · +18».
 
 ---
@@ -299,14 +319,13 @@ Volumen real: 40 stripers, 44 boys, 2 gogós, 3 animadores, 1 broma/actor, 9 dis
 | D1 | URL | **Conservar las actuales + 301 solo de las copias** · rutas cortas nuevas (`/stripers/luna`) con ~2.070 redirecciones |
 | D2 | Reserva | **WhatsApp + enlace de pago (Bizum/Redsys) que envía el gestor al confirmar** · enlace fijo «Pagar señal» por servicio · mantener carrito con pago online (fuera de kit) |
 | D3 | Barra móvil | **[Menú] [WhatsApp] [Llamar]** · [WhatsApp] [Llamar] |
-| D4 | Dirección visual | **«Gala» (negro cálido + oro del logo)** · «Neón de feria» (berenjena + magenta, solo si el logo oficial es el magenta) |
 | D5 | Analítica | **Vercel Analytics sin cookies (kit)** · mantener Google Analytics/Ads (hace falta ampliar el aviso de cookies de core) |
 
 ---
 
 ## 13. Qué entregar
 
-1. Ficha de tokens y ficha de estilo fotográfico (registros noche/día).
+1. Ficha de tokens (con los colores actuales), comparativa «antes / después» de la home y la ficha de artista para comprobar que se reconoce la marca, y ficha de estilo fotográfico (registros noche/día).
 2. Pantallas en 1440 y 390: home, índice de categoría (Stripers), categoría en ciudad (Stripers en Valencia), ficha de artista (Luna) y la de un boy (Dante), ficha de vehículo (Discobus Rosa 20 pax, Sevilla), ficha de local (Pilsen), índice de packs, ficha de pack (Día y noche total), tipo de fiesta Cumpleaños (registro de día), guía de ciudad (despedida de soltera en Sevilla), Mi Fiesta (vacía y con 3 elementos), asistente (los 4 pasos y el resultado), contacto y 404.
 3. Todos los componentes del §7 con sus estados.
 4. Mapa de CTAs (qué botón, dónde, con qué mensaje).
